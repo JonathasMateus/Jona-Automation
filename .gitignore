@@ -1,0 +1,14 @@
+**/bin/
+**/obj/
+.build/
+dist/
+*.user
+
+**/JonhFlow-data/
+*.exe
+*.msi
+*.zip
+Aplicativo para lançamento/*/*
+!Aplicativo para lançamento/Aprovado para testes/2.0 - Jona Automation/
+Aplicativo para lançamento/Aprovado para testes/2.0 - Jona Automation/*
+!Aplicativo para lançamento/Aprovado para testes/2.0 - Jona Automation/README.md

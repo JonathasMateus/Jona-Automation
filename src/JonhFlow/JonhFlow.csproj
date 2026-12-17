@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>JonaAutomation</AssemblyName>
+    <RootNamespace>JonhFlow</RootNamespace>
+    <OutputType>WinExe</OutputType>
+    <UseWPF>true</UseWPF>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon Condition="Exists('Assets/JonaAutomation.ico')">Assets/JonaAutomation.ico</ApplicationIcon>
+    <Description>Central de automação de mouse e teclado da JONA SOFTWARE</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.WindowsDesktop.App.WindowsForms" />
+    <Using Include="System.IO" />
+    <Resource Include="Assets/JonhFlow.png" Condition="Exists('Assets/JonhFlow.png')" />
+    <Resource Include="Assets/Wordmark.png" />
+    <Resource Include="Assets/JonaAutomation-icon.png" />
+  </ItemGroup>
+</Project>
